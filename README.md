@@ -6,7 +6,7 @@ An interactive retail analytics portfolio project covering revenue, profitabilit
 
 ## Dashboard preview
 
-![Executive Overview](screenshots/01-executive-overview-summary.png)
+![Executive Overview](01-executive-overview-summary.png)
 
 ## Business objectives
 
@@ -32,14 +32,14 @@ Derby Riverside led revenue at approximately £7.0K, while Manchester Arndale ac
 
 | Page | Summary | Details |
 |---|---|---|
-| Executive Overview | [Preview](screenshots/01-executive-overview-summary.png) | [Preview](screenshots/02-executive-overview-details.png) |
-| Product Performance | [Preview](screenshots/03-product-performance-summary.png) | [Preview](screenshots/04-product-performance-details.png) |
-| Customer Analytics | [Preview](screenshots/05-customer-analytics-summary.png) | [Preview](screenshots/06-customer-analytics-details.png) |
-| Store Performance | [Preview](screenshots/07-store-performance-summary.png) | [Preview](screenshots/08-store-performance-details.png) |
+| Executive Overview | [Preview](01-executive-overview-summary.png) | [Preview](02-executive-overview-details.png) |
+| Product Performance | [Preview](03-product-performance-summary.png) | [Preview](04-product-performance-details.png) |
+| Customer Analytics | [Preview](05-customer-analytics-summary.png) | [Preview](06-customer-analytics-details.png) |
+| Store Performance | [Preview](07-store-performance-summary.png) | [Preview](08-store-performance-details.png) |
 
 ### Store performance
 
-![Store Performance](screenshots/07-store-performance-summary.png)
+![Store Performance](07-store-performance-summary.png)
 
 The Store Details screenshot shows a selected store context; its KPI values should not be compared directly with the unfiltered baseline.
 
@@ -67,11 +67,8 @@ The report features slicers, KPI cards, summary/detail bookmarks, matrix tables,
 
 ## How to use
 
-1. Download [Retail Dashboard.pbix](dashboard/Retail%20Dashboard.pbix).
+1. Download [Retail Dashboard.pbix](Retail%20Dashboard.pbix).
 2. Open it in Microsoft Power BI Desktop.
 3. Explore the pages, slicers and Summary/Details bookmarks.
 4. To refresh the data, update the source workbook path in Power Query if necessary. The supplied workbook is in `data/`.
 
-## Data and redistribution
-
-This is a guided educational portfolio project. The source workbook contains customer-name fields, and the PBIX may embed the same data. Before sharing these files publicly, confirm that the dataset is synthetic or authorised for public redistribution, that the report contains no confidential information, and that you have permission to share the guided materials. No licence is asserted here for third-party materials.
